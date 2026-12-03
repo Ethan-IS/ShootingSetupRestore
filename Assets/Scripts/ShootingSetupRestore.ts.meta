@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/ac1f437a-01aa-45d7-8cad-9ef809e3b3e3>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> cdcfede0-ce92-4511-afe6-77996cac78cd
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> cdcfede0-ce92-4511-afe6-77996cac78cd
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 683c7621-f3b3-48af-b78e-bd2a4d252d78
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/683c7621-f3b3-48af-b78e-bd2a4d252d78>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 282ff405-787f-4d4f-8640-bafe3225bd01
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    releaseToleranceCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - releaseToleranceCm: !<float> 2.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input float releaseToleranceCm = 2
