@@ -103,4 +103,4 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 </details>
 
-That notice does not cover this project's original code, which has no license yet.
+This project's original code is available under the [MIT License](LICENSE), Copyright (c) 2026 Ethan Parker. That license does not cover the bundled packages, plugin, or template assets.
